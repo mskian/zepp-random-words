@@ -1,0 +1,17 @@
+{
+  "name": "random words",
+  "version": "1.0.0",
+  "description": "Discover random words with definitions and pronunciations",
+  "main": "app.js",
+  "scripts": {
+    "test": "zeus preview"
+  },
+  "author": "Santhosh Veer",
+  "license": "MIT",
+  "devDependencies": {
+    "@zeppos/device-types": "4.0.0"
+  },
+  "dependencies": {
+    "@zeppos/zml": "0.0.43"
+  }
+}
