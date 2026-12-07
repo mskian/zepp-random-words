@@ -64,7 +64,7 @@ Place transparent 32-bit RGBA PNG icons in `assets/default.r/`:
 ```bash
 git clone https://github.com/mskian/zepp-random-words.git
 cd zepp-random-words
-npm install
+pnpm install
 ```
 
 ### 2. Authenticate Zeus CLI
